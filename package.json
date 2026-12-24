@@ -63,11 +63,11 @@
     }
   },
   "devDependencies": {
-    "@opentui/core": "0.6.1",
-    "@opentui/keymap": "0.6.1",
-    "@opentui/solid": "0.6.1",
-    "@types/bun": "1.4.2",
+    "@opentui/core": "0.9.19",
+    "@opentui/keymap": "0.9.19",
+    "@opentui/solid": "0.9.19",
+    "@types/bun": "1.5.0",
     "@xterm/headless": "6.0.0",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   }
 }
